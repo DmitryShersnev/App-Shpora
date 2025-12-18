@@ -1,0 +1,76 @@
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+.header {
+  background-color: #5158de;
+  color: white;
+  padding: 0px 150px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.layout {
+  display: flex;
+}
+
+.sidebar {
+  background-color: #756ddc;
+  width: 200px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+
+  padding: 8px;
+}
+.sidebar a:hover {
+  font-size: large;
+  background-color: #5158de;
+  border: 1px solid white;
+  border-radius: 10px;
+}
+
+.sidebar a.active {
+  font-size: large;
+  background-color: #5158de;
+
+  border-radius: 10px;
+}
+
+.main {
+  width: 1000px;
+  margin-left: 40px;
+  margin-bottom: 20px;
+}
+
+.app.dark {
+  background-color: #222;
+  color: #ddd;
+}
+
+.app.dark .header {
+  background-color: #333;
+}
+
+.app.dark .sidebar {
+  background-color: #444;
+}
+
+.app.dark .sidebar a {
+  color: #ddd;
+}
+
+.app.dark .sidebar a:hover,
+.app.dark .sidebar a.active {
+  background-color: #555;
+}
